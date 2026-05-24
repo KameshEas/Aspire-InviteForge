@@ -1,0 +1,28 @@
+{
+  "id": "root",
+  "type": "container",
+  "style": {
+    "padding": "24px",
+    "fontFamily": "Inter, system-ui, -apple-system"
+  },
+  "children": [
+    {
+      "id": "title",
+      "type": "text",
+      "props": { "text": "Welcome to InviteForge" },
+      "style": { "fontSize": "28px", "fontWeight": 700, "marginBottom": "12px" }
+    },
+    {
+      "id": "subtitle",
+      "type": "text",
+      "props": { "text": "A tiny demo of the recursive renderer." },
+      "style": { "fontSize": "16px", "color": "#555", "marginBottom": "16px" }
+    },
+    {
+      "id": "hero",
+      "type": "image",
+      "props": { "src": "/vercel.svg", "alt": "logo" },
+      "style": { "width": "160px", "height": "auto" }
+    }
+  ]
+}
