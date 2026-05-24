@@ -1,5 +1,5 @@
 import React from "react";
-import RenderNode from "../../core/renderer/RenderNode";
+import DemoClient from "./DemoClient";
 import sample from "../../core/sample/sampleProject.json";
 
 export const metadata = {
@@ -7,15 +7,11 @@ export const metadata = {
 };
 
 export default function DemoPage() {
-  // sample is typed as unknown when importing json; cast for simplicity
-  const tree = sample as any;
-
+  // Server component: render the client-only interactive demo
   return (
-    <main style={{ padding: 24 }}>
-      <h1 style={{ marginBottom: 12 }}>InviteForge — Renderer Demo</h1>
-      <div style={{ border: "1px solid #e5e7eb", borderRadius: 8, padding: 16 }}>
-        <RenderNode node={tree} />
-      </div>
+    <main className="ds-root">
+      <h1 className="ds-page-title ds-heading">InviteForge — Renderer Demo</h1>
+      <DemoClient initialTree={sample as any} />
     </main>
   );
 }

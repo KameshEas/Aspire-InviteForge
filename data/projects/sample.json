@@ -1,0 +1,8 @@
+{
+  "id": "sample",
+  "type": "container",
+  "style": { "padding": "24px" },
+  "children": [
+    { "id": "title", "type": "text", "props": { "text": "Sample saved project" }, "style": { "fontSize": "20px", "fontWeight": 700 } }
+  ]
+}

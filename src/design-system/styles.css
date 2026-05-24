@@ -1,0 +1,102 @@
+@import './tokens.css';
+
+/* Base utilities for the design system */
+:root {
+  --bg: rgba(var(--ds-bg));
+  --fg: rgb(var(--ds-fg));
+  --muted: rgb(var(--ds-muted));
+  --surface: rgb(var(--ds-surface));
+  --border: rgb(var(--ds-border));
+}
+
+* { box-sizing: border-box; }
+
+.ds-container {
+  font-family: var(--ds-font-sans);
+  color: var(--fg);
+}
+
+.ds-canvas {
+  flex: 1;
+  background: linear-gradient(180deg, rgba(var(--ds-bg),1), rgba(var(--ds-surface),1));
+  padding: var(--ds-space-lg);
+}
+
+.ds-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--ds-radius-md);
+  padding: var(--ds-space-md);
+  box-shadow: var(--ds-shadow-1);
+}
+
+.ds-toolbar {
+  display:flex;
+  gap: var(--ds-space-sm);
+  align-items:center;
+  padding: var(--ds-space-sm) var(--ds-space-md);
+  border-bottom: 1px solid var(--border);
+}
+
+.ds-text--muted { color: var(--muted); font-size: var(--ds-type-sm); }
+.ds-heading { font-weight:600; font-size: var(--ds-type-lg); }
+
+.ds-button {
+  display:inline-flex;align-items:center;gap:8px;
+  padding: 8px 12px;
+  font-size: var(--ds-type-sm);
+  border-radius: var(--ds-radius-sm);
+  border: 1px solid transparent;
+  background: transparent;
+  cursor: pointer;
+}
+
+.ds-button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.ds-button--primary {
+  background: linear-gradient(180deg, rgba(var(--ds-primary-100),1), rgba(var(--ds-primary-500),1));
+  color: white; border-color: rgba(var(--ds-primary-600),0.15);
+  box-shadow: var(--ds-shadow-1);
+}
+
+.ds-button--ghost {
+  background: transparent; color: var(--fg); border-color: var(--border);
+}
+
+.ds-sidebar { width: 320px; }
+
+.ds-input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--fg);
+}
+
+.ds-textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--fg);
+}
+
+.ds-selected { outline: 2px solid rgba(var(--ds-primary-500),0.9); border-radius: 4px; }
+
+.ds-surface { background: var(--surface); padding: var(--ds-space-md); border-radius: var(--ds-radius-md); }
+
+.ds-root { display:flex; gap:16px; padding:24px; }
+
+.ds-toolbar .title { flex: 1; }
+.ds-sidebar--wide { width: 360px; }
+.ds-full-height { height: 100%; }
+.ds-link { color: #0366d6; text-decoration: underline; }
+
+.ds-actions { margin-bottom: 12px; display:flex; align-items:center; gap:8px; }
+.ds-list-item { margin-top: 8px; }
+.ds-page-title { margin-bottom: 12px; }
+
+.ds-stack-gap { margin-top: 8px; }
+.ds-fill { flex: 1; }
+.ds-surface { background: var(--surface); padding: var(--ds-space-md); border-radius: var(--ds-radius-md); min-height: 400px; }
